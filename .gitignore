@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 临时产物
+*.bak
+*.tmp
+审校导出.json
+审校报告.docx
+
+# 编辑器与系统
+.obsidian/
+.DS_Store
+Thumbs.db
+*.swp
